@@ -14,5 +14,6 @@ The third sample text
 | Portuguese | B2 | B1 | B1 |
 
 
+![gato](https://github.com/user-attachments/assets/ad51719e-65ba-4080-b466-18cfa53f4a34)
 
 Welcome to the Free-Practice wiki!
