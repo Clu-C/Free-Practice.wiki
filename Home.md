@@ -15,7 +15,15 @@ Freelance or remote translator and content editor role in the tech, gaming, or d
 industries. Seeking to apply my expertise in multilingual translation, localization, and AI-assisted
 editing to create high-impact, culturally adapted content.
 
-## Languages
+# Table of Contents
+1. [Core Skills & Expertise](#Core-Skills-&-Expertise)
+2. [Languages](#languages)
+3. [Full CV](#Full-CV)
+4. [Gato](#sample-image)
+5. [Contact](#contact-me)
+
+
+### Languages
 
 | | **Reading** | **Writing** | **Speaking** |
  --- | --- | --- | ---
@@ -23,8 +31,21 @@ editing to create high-impact, culturally adapted content.
 | Italian | C1 | B2 | B2 |
 | Portuguese | B2 | B1 | B1 |
 
-## Sample iamge
+### Full CV
+You can find a more detailed CV for further reference and contact:
+[Link to my CV](https://github.com/user-attachments/files/20516614/Claudia.Cayama.-.Freelance.Translator.pdf)
+
+## Sample image
 ![gato](https://github.com/user-attachments/assets/ad51719e-65ba-4080-b466-18cfa53f4a34)
 
-**Contact me** [sample-email@email.com](mailto:sample-email@email.com)
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+## Sample video
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Ch9--kBhVOs">
+         <img src="https://img.youtube.com/vi/Ch9--kBhVOs/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+
+
+**Contact me** 
+[sample-email@email.com](mailto:sample-email@email.com)
