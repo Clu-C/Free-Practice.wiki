@@ -20,4 +20,5 @@ To begin this tutorial you need to have installed in your Mac the Notes app vers
 ### Result
 A new blank page will be created where you can start writing. Start by writing down a few product ideas before you begin your first email draft.
 ### Example
-_In this section example on performing the steps to achieve the expected result._
+This is a sample note created following the above steps with some content created to use in the email.
+![image](https://github.com/Clu-C/Free-Practice/blob/main/Note%20created.png)
