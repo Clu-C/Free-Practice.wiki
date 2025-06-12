@@ -23,6 +23,8 @@ A new blank page will be created where you can start writing. Start by writing d
 This is a sample note created following the above steps with some content created to use in the email.
 ![image](https://github.com/Clu-C/Free-Practice/blob/main/Note%20created.png)
 
+Now you know how to create and format notes in the Notes app on your Mac — a quick and effective way to stay organized
+
 ## References
 See also:
 - [How to change font color on Notes](#How-to-change-font-color-on-notes)
