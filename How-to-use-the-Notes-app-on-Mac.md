@@ -12,13 +12,12 @@ You can use Notes to jot down your brainstorm ideas and then turn them into an e
 ### Summary
 In the following section we will create a new note to draft an email and apply format to the different sections to highlight different subjects. When we finish, we will copy-paste the note in a new email.
 ### Prerequisites
-Yo begin this tutorial you need to have installed in your Mac the Notes app version 4.12.6 (2998.56) or later. You also need an email account to paste the body of the message.
+To begin this tutorial you need to have installed in your Mac the Notes app version 4.12.6 (2998.56) or later. You also need an email account to paste the body of the message.
 ### Steps
 1. Click on the Notes app pinned in the Dock to open it.
-2. Click on the New Note icon to create the note.
-
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+2. On the toolbar click on the New Note icon to create a note.
+![image](https://github.com/Clu-C/Free-Practice/blob/main/New%20note.png)
 ### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
+A new blank page will be created where you can start writing. Start by writing down a few product ideas before you begin your first email draft.
 ### Example
 _In this section example on performing the steps to achieve the expected result._
