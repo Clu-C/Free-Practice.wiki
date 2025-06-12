@@ -22,3 +22,9 @@ A new blank page will be created where you can start writing. Start by writing d
 ### Example
 This is a sample note created following the above steps with some content created to use in the email.
 ![image](https://github.com/Clu-C/Free-Practice/blob/main/Note%20created.png)
+
+## References
+See also:
+- [How to change font color on Notes](#How-to-change-font-color-on-notes)
+- [How to delete a note](#How-to-delete-a-note)
+- [How to import a file](#How-to-import-a-file)
